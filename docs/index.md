@@ -1,5 +1,7 @@
 # mojo-hdf5
 
+>[Serialization](https://leo-gan.github.io/serialization/) is the hub for the theory, the history, and the benchmarks.
+
 mojo-hdf5 is an HDF5, NetCDF, and ADIOS2 BP5 library written in
 [Mojo](https://www.modular.com/mojo). The runtime and the code generator are
 Mojo. They do not wrap libhdf5, libnetcdf, or libadios2.
